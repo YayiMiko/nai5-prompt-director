@@ -1,0 +1,64 @@
+{
+  "artists": [
+    {
+      "name": "Sample Artist A",
+      "weight": 0.8,
+      "group": "厚涂"
+    },
+    {
+      "name": "Sample Artist B",
+      "weight": 1.0,
+      "group": "厚涂"
+    },
+    {
+      "name": "Sample Artist C",
+      "weight": 1.2,
+      "group": "厚涂"
+    },
+    {
+      "name": "Sample Artist D",
+      "weight": 1.0,
+      "group": "厚涂"
+    },
+    {
+      "name": "Sample Artist E",
+      "weight": 0.9,
+      "group": "渐变"
+    },
+    {
+      "name": "Sample Artist F",
+      "weight": 1.0,
+      "group": "渐变"
+    },
+    {
+      "name": "Sample Artist G",
+      "weight": 0.7,
+      "group": "渐变"
+    },
+    {
+      "name": "Sample Artist H",
+      "weight": 1.0,
+      "group": "风格化"
+    },
+    {
+      "name": "Sample Artist I",
+      "weight": 1.1,
+      "group": "风格化"
+    },
+    {
+      "name": "Sample Artist J",
+      "weight": 1.0,
+      "group": "风格化"
+    },
+    {
+      "name": "Sample Artist K",
+      "weight": 0.6,
+      "group": "笔触"
+    },
+    {
+      "name": "Sample Artist L",
+      "weight": 1.0,
+      "group": "笔触"
+    }
+  ]
+}

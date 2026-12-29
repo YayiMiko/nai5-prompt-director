@@ -1,0 +1,9 @@
+pkg/
+__pycache__/
+*.pyc
+*.tmp
+/prompts/current_tags.md
+/dist/current_tags.md
+/artists.normalized.json
+/*.docx
+/.nai5-local/

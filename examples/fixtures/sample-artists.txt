@@ -1,0 +1,8 @@
+# sample fictional artists
+Sample Artist A | 0.8
+Sample Artist B
+Sample Artist C | 1.2
+[@Sample Artist D::1.0]
+0.7::artist:Sample Artist E::
+artist:Sample Artist F
+Sample Artist G, Sample Artist H
